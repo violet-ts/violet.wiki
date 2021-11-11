@@ -1,4 +1,4 @@
-## 権限
+## 認証
 
 現在は雑に GitHub ユーザ名で判定しています。追加するユーザがいる場合、GitHub ユーザ名を変更する際は[インフラチーム](https://github.com/orgs/violet-ts/teams/infrastructure)メンバにご相談ください。
 
