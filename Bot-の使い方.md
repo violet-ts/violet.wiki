@@ -2,7 +2,7 @@
 
 現在は雑に GitHub ユーザ名で判定しています。追加するユーザがいる場合、GitHub ユーザ名を変更する際は[インフラチーム](https://github.com/orgs/violet-ts/teams/infrastructure)メンバにご相談ください。
 
-(TODO) GitHub の Unique ID があるのでそれを使い、Dev 用 Cognito Pool でユーザ管理を行う。
+(TODO) Dev 用 Cognito Pool でユーザ管理を行う。
 
 
 ## コマンドの実行方法
