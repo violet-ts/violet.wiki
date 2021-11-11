@@ -65,6 +65,11 @@ PR や Issue で `/` (スラッシュ) から始まる行を含むコメント�
 4. もとの PR で URL などをレビュー用に表示する場合は `/preview/status` とします
 
 
+## AWS の権限が必要な操作をする手順
+
+(TODO) 準備中
+
+
 ## リンク
 
 - 実装本体: https://github.com/violet-ts/violet-infrastructure/tree/main/pkg/bot
